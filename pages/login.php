@@ -1,3 +1,5 @@
+<link rel="stylesheet" href="style.css">
+
 <?php
 $username = '';
 $usernameErr = $passwdErr = '';
@@ -21,7 +23,7 @@ if (isset($_POST['username'], $_POST['passwd'])) {
     }
 }
 ?>
-<form method="post" action="./?page=login" class="col-md-10 col-lg-6 mx-auto">
+<form method="post" action="./?page=login" class="col-md-10 col-lg-6 mx-auto" >
     <h3>Login Page</h3>
     <div class="mb-3">
         <label class="form-label">Username</label>
@@ -39,5 +41,5 @@ if (isset($_POST['username'], $_POST['passwd'])) {
         <input type="checkbox" class="form-check-input" id="exampleCheck1">
         <label class="form-check-label" for="exampleCheck1">Check me out</label>
     </div>
-    <button type="submit" class="btn btn-primary">Submit</button>
+    <button type="submit" class="btn btn-outline-primary">Submit</button>
 </form>

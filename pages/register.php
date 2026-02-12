@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="style.css">
 <?php
 $nameErr = $usernameErr = $passwdErr = '';
 $name = $username = '';
@@ -62,5 +63,7 @@ if (isset($_POST['name'], $_POST['username'], $_POST['passwd'], $_POST['confirmP
         <label class="form-label">Confirm Password</label>
         <input name="confirmPasswd" type="password" class="form-control">
     </div>
-    <button type="submit" class="btn btn-primary">Submit</button>
+    <button type="submit" class="btn btn-outline-primary">Submit</button>
+    <!-- <a href="./?page=register" class="btn btn-outline-danger">Deleted</a> -->
+    
 </form>

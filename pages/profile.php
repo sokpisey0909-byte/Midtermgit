@@ -1,3 +1,4 @@
+<link rel="stylesheet" href="style1.css">
 <?php
 $oldPasswd = $newPasswd = $confirmNewPasswd = '';
 $oldPasswdErr = $newPasswdErr = '';
@@ -96,7 +97,7 @@ if (isset($_POST['uploadPhoto']) && isset($_FILES['photo'])) {
             <div class="d-flex justify-content-center">
                 <input name="photo" type="file" id="profileUpload" hidden>
                 <label role="button" for="profileUpload">
-                    <img src="./assets/images/<?php echo $photo ?>" class="rounded" height="100"  weight="100">
+                    <img src="./assets/images/<?php echo $photo ?>" class="rounded" height="150"  weight="100">
                 </label>
                 <?php
                 if (!$response) { ?>
@@ -110,8 +111,9 @@ if (isset($_POST['uploadPhoto']) && isset($_FILES['photo'])) {
                 ?>
             </div>
             <div class="d-flex justify-content-center">
-                <button type="submit" name="deletePhoto" class="btn btn-danger">Delete</button>
-                <button type="submit" name="uploadPhoto" class="btn btn-success">Upload</button>
+                <button type="submit" name="deletePhoto" class="btn btn-outline-danger" onclick="return confirm('Are you sure you want to deleted this image?')">Delete</button>
+                <button type="submit" name="uploadPhoto" class="btn btn-outline-success" onclick="return confirm('Do you want to upload this image?')">Upload</button>
+                
             </div>
         </form>
     </div>
@@ -138,7 +140,8 @@ if (isset($_POST['uploadPhoto']) && isset($_FILES['photo'])) {
                 <label class="form-label">Confirm New Password</label>
                 <input name="confirmNewPasswd" type="password" class="form-control">
             </div>
-            <button type="submit" name="changePasswd" class="btn btn-primary">Submit</button>
+            <button type="submit" name="changePasswd" class="btn btn-outline-primary">Submit</button>
+            <a href="./?page=profile" class="btn btn-outline-danger">Deleted</a>
         </form>
     </div>
 </div>

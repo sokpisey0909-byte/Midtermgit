@@ -1,0 +1,111 @@
+/* Page */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #f3f4f6;
+}
+
+/* Layout */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px;
+    flex-wrap: wrap;
+}
+
+/* Cards */
+.profile-card,
+.password-card {
+    background: #ffffff;
+    width: 350px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Profile Image */
+.profile-image {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.profile-image img {
+    width: 100px;
+    height: 50px;
+    border-radius: 50%;
+    border: 3px solid #1e3a8a;
+    object-fit: cover;
+}
+
+/* Titles */
+h3 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #1e3a8a;
+}
+
+/* Input */
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 14px;
+    color: #333;
+}
+
+input[type="password"],
+input[type="file"] {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 6px;
+    border: 1px solid #ddd;
+    outline: none;
+}
+
+input:focus {
+    border-color: #1e3a8a;
+}
+
+/* Buttons */
+.btn {
+    width: 50%;
+    padding: 10px;
+    border-radius: 3px;
+    border: none;
+    cursor: pointer;
+    font-weight: 500;
+    margin-top: 10px;
+}
+
+/* Primary Button */
+.submit-btn,
+.upload-btn {
+    background: #1e3a8a;
+    color: white;
+}
+
+.submit-btn:hover,
+.upload-btn:hover {
+    opacity: 0.5;
+}
+
+/* Delete Button (Outlined Style) */
+.delete-btn {
+    background: transparent;
+    border: 1px solid #1e3a8a;
+    color: #1e3a8a;
+}
+
+.delete-btn:hover {
+    background: #1e3a8a;
+    color: white;
+}
+
+/* Button Group */
+.btn-group {
+    display: flex;
+    gap: 5px;
+}
