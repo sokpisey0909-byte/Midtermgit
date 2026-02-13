@@ -1,4 +1,5 @@
 <link rel="stylesheet" href="style1.css">
+
 <?php
 $oldPasswd = $newPasswd = $confirmNewPasswd = '';
 $oldPasswdErr = $newPasswdErr = '';
@@ -9,7 +10,7 @@ $photo = empty(getUserImage($_SESSION['user_id'])) ? 'emptyuser.png' : getUserIm
 if (isset($_POST['changePasswd'], $_POST['oldPasswd'], $_POST['newPasswd'], $_POST['confirmNewPasswd'])) {
     $oldPasswd = trim($_POST['oldPasswd']);
     $newPasswd = trim($_POST['newPasswd']);
-    $confirmNewPasswd = trim($_POST['confirmNewPasswd']);
+    $confirmNewPasswd = trim($_POST['confirmNewPasswd']);  // trim remove spaces
     if (empty($oldPasswd)) {
         $oldPasswdErr = 'please input your old password';
     }
@@ -97,7 +98,7 @@ if (isset($_POST['uploadPhoto']) && isset($_FILES['photo'])) {
             <div class="d-flex justify-content-center">
                 <input name="photo" type="file" id="profileUpload" hidden>
                 <label role="button" for="profileUpload">
-                    <img src="./assets/images/<?php echo $photo ?>" class="rounded" height="150"  weight="100">
+                    <img src="./assets/images/<?php echo $photo ?>" class="rounded" height="150" weight="50">
                 </label>
                 <?php
                 if (!$response) { ?>
@@ -111,9 +112,11 @@ if (isset($_POST['uploadPhoto']) && isset($_FILES['photo'])) {
                 ?>
             </div>
             <div class="d-flex justify-content-center">
-                <button type="submit" name="deletePhoto" class="btn btn-outline-danger" onclick="return confirm('Are you sure you want to deleted this image?')">Delete</button>
-                <button type="submit" name="uploadPhoto" class="btn btn-outline-success" onclick="return confirm('Do you want to upload this image?')">Upload</button>
-                
+                <button type="submit" name="deletePhoto" class="btn btn-outline-danger"
+                    onclick="return confirm('Are you sure you want to deleted this image?')">Delete</button>
+                <button type="submit" name="uploadPhoto" class="btn btn-outline-success"
+                    onclick="return confirm('Do you want to upload this image?')">Upload</button>
+
             </div>
         </form>
     </div>

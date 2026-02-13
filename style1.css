@@ -68,9 +68,9 @@ input[type="file"] {
 input:focus {
     border-color: #1e3a8a;
 }
-
-/* Buttons */
-.btn {
+/* 
+Buttons */
+/* .btn {
     width: 50%;
     padding: 10px;
     border-radius: 3px;
@@ -78,7 +78,7 @@ input:focus {
     cursor: pointer;
     font-weight: 500;
     margin-top: 10px;
-}
+} */
 
 /* Primary Button */
 .submit-btn,
@@ -104,8 +104,8 @@ input:focus {
     color: white;
 }
 
-/* Button Group */
+/* Button Group
 .btn-group {
     display: flex;
-    gap: 5px;
-}
+    gap: 10px;
+} */
